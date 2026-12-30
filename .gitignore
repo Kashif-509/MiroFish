@@ -58,3 +58,20 @@ backend/uploads/
 
 # Docker 数据
 data/
+
+# GCP / AIGeeks production artifacts (keep scripts only in git)
+aigeeks_thumbnails_work/
+AIGeeks_YouTube_Thumbnails_4K_*.zip
+*.mp4
+*.mov
+thumb_test_raw.png
+imagen_probe_out.png
+billing_probe.txt
+billing_probe2.txt
+_space_probe.txt
+_meta_*.txt
+pip-shot-*.mp4
+
+# Local one-off docs (optional narrative drafts)
+PIP-10-minute-script.md
+PIP-revision-audit.md

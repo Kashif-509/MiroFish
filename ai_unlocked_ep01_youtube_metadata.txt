@@ -1,0 +1,33 @@
+TITLE
+Inside the AI Brain — LLMs, Training, Hallucinations & RAG Explained | AI Unlocked Ep.1
+
+DESCRIPTION
+What if a machine could write a book but forget your name a second later? AI Unlocked Episode 1 takes you inside the black box—no coding required.
+
+Follow Kai and Byte through a cinematic anime-style journey from raw text to answers you can trust. You will see how large language models tokenize language, build embeddings, use attention, predict the next token, train on GPUs, align with RLHF, and why they hallucinate. Then we connect memory, RAG, fine-tuning, prompts, and agents into one clear picture.
+
+🎬 AI UNLOCKED — Episode 1: Inside the AI Brain
+⏱️ Runtime: ~3 minutes | 1080p | English narration
+🤖 Educators: Byte (AI) & Kai (engineer)
+
+⏰ CHAPTERS
+0:00 What Exactly Is an LLM?
+0:22 How AI Actually Thinks (tokens, embeddings, attention)
+0:44 How ChatGPT Is Trained (pretraining, GPUs, RLHF)
+1:06 Why AI Lies With Confidence (hallucinations & context limits)
+1:28 RAG Explained in 30 Seconds
+1:50 How AI Agents Work
+
+📌 YOU WILL LEARN
+• Rules-based software vs generative AI
+• Tokens, embeddings, and transformer attention
+• Pretraining, fine-tuning, and inference
+• Why answers vary and what “hallucination” means
+• Chat memory, retrieval (RAG), and tool-using agents
+
+🔔 Subscribe for AI Unlocked — full episodes and practical AI literacy for everyone.
+
+#AI #LLM #ChatGPT #MachineLearning #RAG #ArtificialIntelligence #AIUnlocked #AIGeeks #GenerativeAI #Transformer
+
+TAGS
+AI,LLM,large language model,ChatGPT,how AI works,transformer,tokens,embeddings,attention,pretraining,RLHF,hallucination,RAG,retrieval augmented generation,AI agents,prompt engineering,machine learning explained,AI education,AI Unlocked,AI Geeks,generative AI,neural networks,GPT explained,AI for beginners

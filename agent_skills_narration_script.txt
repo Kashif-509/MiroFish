@@ -1,0 +1,40 @@
+Agent Skills — 3-Minute Cut (~420 words @ ~140 wpm)
+Record/TTS this track; lay Veo clips on timeline markers; mute Veo ambience under voice.
+
+=== TIMELINE ===
+0:00–0:16  Veo 01–02
+0:16–0:32  Veo 03–04
+0:32–0:48  Veo 05–06
+0:48–1:06  *** CODE INSERT: SKILL.md frontmatter + 4 steps (screen, not Veo) ***
+1:06–1:22  Veo 07–08
+1:22–1:30  Veo 09
+1:30–1:48  *** CODE INSERT: discover_skills() → catalog in system prompt ***
+1:48–1:56  Veo 10–11
+1:56–2:06  Veo 12
+2:06–2:24  *** CODE INSERT: UseSkillTool activation ***
+2:24–2:48  Veo 13–16
+2:48–3:00  Veo 17–18
+
+=== NARRATION (read straight through; edit splices to inserts) ===
+
+[0:00] Same long prompt, ten times a week — search, summarize, score, Trello. Copy-paste forever. Skills are the fix: reusable procedures your agent can discover and run.
+
+[0:16] Tools are abilities — search, files, APIs. A skill is the recipe: which tools, in what order. Knives and pans versus the recipe card. Define once; say “add this paper” and the agent knows the steps.
+
+[0:32] Skills are an open standard — agentskills.io — supported across Claude Code, Cursor, Copilot, and more. Share yours or install from marketplaces like skills.sh.
+
+[0:48] A skill is SKILL.md: YAML frontmatter with name and description, then a step-by-step body. Optional scripts, references, and assets live beside it — one folder, one skill.
+
+[1:06] Project folder? Project-scoped. Home directory? User-scoped for every repo. We use .agents/skills so it works across clients.
+
+[1:22] Three steps: discovery — read names and descriptions only. Activation — load full SKILL.md when the task fits. Execution — follow the workflow and call tools. Progressive disclosure.
+
+[1:30] In code: discover_skills() on each run, build a catalog, inject it into the system prompt so the model knows what exists.
+
+[1:48] The model calls UseSkillTool with a skill name; the tool returns the body and bundled resources. Or you force it with run_with_skill() — no guessing.
+
+[2:06] Show the tool class and one notebook run — activation in one screen.
+
+[2:24] In multi-agent setups, skills shape each agent’s role; you can scope discovery or mark skills explicit-only.
+
+[2:48] Recap: SKILL.md bundles, discover → activate → execute. Your challenge: write a skill that uses an MCP tool, run it both ways, compare. Next: memory.
